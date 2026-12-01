@@ -75,7 +75,7 @@ export default function Game(){
             top : topRatio
         }
 
-        fetch('https://waldo-backend.fly.dev/check', {
+        fetch('/api/check', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json'
@@ -123,7 +123,7 @@ export default function Game(){
             const data = {
                 gameId : gameId,
             }
-            fetch('https://waldo-backend.fly.dev/', {
+            fetch('/api/', {
             method: 'PUT',
             headers: {
                 'Content-Type': 'application/json'
@@ -144,7 +144,7 @@ export default function Game(){
             gameId : gameId,
             username : e.target.username.value
         }
-        fetch('https://waldo-backend.fly.dev/username', {
+        fetch('/api/username', {
             method: 'PUT',
             headers: {
                 'Content-Type': 'application/json'

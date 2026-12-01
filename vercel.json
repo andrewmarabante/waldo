@@ -1,0 +1,10 @@
+{
+  "installCommand": "cd waldo && npm ci && cd front_end/waldo_front_end && npm ci",
+  "buildCommand": "cd waldo/front_end/waldo_front_end && npm run build",
+  "outputDirectory": "waldo/front_end/waldo_front_end/dist",
+  "functions": { "api/index.js": { "includeFiles": "waldo/{views,public}/**" } },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

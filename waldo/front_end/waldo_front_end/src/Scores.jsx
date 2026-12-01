@@ -8,7 +8,7 @@ export default function Scores(){
 
     useEffect(() => {
         
-        fetch('https://waldo-backend.fly.dev/', {
+        fetch('/api/', {
             method: 'GET',
             headers: {
                 'Content-Type': 'application/json'

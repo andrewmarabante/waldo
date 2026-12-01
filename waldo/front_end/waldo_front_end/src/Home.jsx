@@ -7,7 +7,7 @@ function Home() {
 
 const handleClick = () => {
 
-   fetch('https://waldo-backend.fly.dev/', {
+   fetch('/api/', {
     method: 'POST',
    })
    .then((result) => result.json())

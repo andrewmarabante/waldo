@@ -11,10 +11,11 @@ var logger = require('morgan');
 
 var indexRouter = require('./routes/index');
 
-const allowedOrigins = ['https://waldo-lemon.vercel.app']; 
+const allowedOrigins = ['https://waldo-lemon.vercel.app', 'https://am-waldo.vercel.app'];
 const corsOptions = {
   origin: function (origin, callback) {
-    if (allowedOrigins.includes(origin)) {
+    // same-origin requests (frontend and API on one Vercel domain) may send no Origin header
+    if (!origin || allowedOrigins.includes(origin)) {
       callback(null, true);
     } else {
       callback(new Error('Not allowed by CORS'));
